@@ -1,0 +1,20 @@
+{
+  "name": "burst-duel-game-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Game API service for Burst Duel.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "NODE_ENV=development node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@koa/router": "^13.1.0",
+    "koa": "^2.16.3",
+    "koa-bodyparser": "^4.4.1"
+  }
+}

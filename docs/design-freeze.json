@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "status": "draft",
+  "frozenAt": null,
+  "project": "burst-duel",
+  "scope": "简易版单机 PvE 玩法设计；不包含 Unity 工程实现，不包含在线 1v1、商业化、复杂帮手与完整成长系统",
+  "sourceDocuments": [
+    "docs/gameplay-deepening-v0.3.md",
+    "docs/x2-x3-copy-zone-design-v0.4.md",
+    "docs/numeric-balance-v0.5.md",
+    "docs/GDD-v1.0.md"
+  ],
+  "items": [
+    {
+      "id": "MECH-001",
+      "type": "mechanic",
+      "name": "回合制抛物线投掷核心循环",
+      "summary": "玩家拖拽决定方向与力度，松手完成一次投掷；投掷结束后切换到敌方回合。",
+      "confirmed": false,
+      "confirmationNote": "方案已形成，待用户确认后冻结"
+    },
+    {
+      "id": "MECH-002",
+      "type": "mechanic",
+      "name": "三种出手选择",
+      "summary": "玩家可直接投掷、绕复制区域、或保守命中身体；不要求每回合追求唯一最优轨迹。",
+      "confirmed": false,
+      "confirmationNote": "方案已形成，待用户确认后冻结"
+    },
+    {
+      "id": "MECH-003",
+      "type": "mechanic",
+      "name": "x2/x3 投掷物数量复制",
+      "summary": "投掷物首次穿过 x2 区域复制为 2 个，首次穿过 x3 区域复制为 3 个；复制物独立飞行与碰撞。",
+      "confirmed": false,
+      "confirmationNote": "用户已确认数量乘 2/乘 3；下层实现规则仍需最终确认"
+    },
+    {
+      "id": "MECH-004",
+      "type": "mechanic",
+      "name": "固定扇形复制与单次触发限制",
+      "summary": "x2 复制角度为 -4°/+4°，x3 为 -5°/0°/+5°；复制物速度为原速度 0.98 倍；一次投掷最多触发一个区域，复制物不再触发区域。",
+      "confirmed": false,
+      "confirmationNote": "设计建议值，需用户确认并通过试玩校准"
+    },
+    {
+      "id": "MECH-005",
+      "type": "mechanic",
+      "name": "复制物独立命中与单次强受击",
+      "summary": "复制物可分别命中同一目标；命中结果分别结算；一次投掷最多触发一次强击飞、击倒或踉跄。",
+      "confirmed": false,
+      "confirmationNote": "设计建议值，需用户确认"
+    },
+    {
+      "id": "MECH-006",
+      "type": "mechanic",
+      "name": "三部位命中",
+      "summary": "简易版保留头部、身体、腿部；暂不加入手臂部位。",
+      "confirmed": false,
+      "confirmationNote": "设计建议值，需用户确认"
+    },
+    {
+      "id": "NUM-001",
+      "type": "numeric",
+      "name": "攻击成长公式",
+      "summary": "attack(L) = round(20 × [1 + 0.15 × (L - 1)])，简易版等级范围 L1-L6。",
+      "confirmed": false,
+      "confirmationNote": "待试玩确认成长是否过强或过弱"
+    },
+    {
+      "id": "NUM-002",
+      "type": "numeric",
+      "name": "部位伤害倍率",
+      "summary": "头部 1.50，身体 1.00，腿部 0.75；无暴击、护盾、减伤。",
+      "confirmed": false,
+      "confirmationNote": "待试玩确认"
+    },
+    {
+      "id": "NUM-003",
+      "type": "numeric",
+      "name": "复制物伤害权重与总上限",
+      "summary": "x2 权重 100%/70%，总伤害上限 1.70 倍；x3 权重 100%/70%/55%，总伤害上限 2.20 倍。",
+      "confirmed": false,
+      "confirmationNote": "设计建议值，待试玩确认"
+    },
+    {
+      "id": "NUM-004",
+      "type": "numeric",
+      "name": "简易版玩家生命与敌方攻击",
+      "summary": "playerHp(L)=100+12×(L-1)，enemyAttack(stage)=round(12+1.5×(stage-1))。",
+      "confirmed": false,
+      "confirmationNote": "待试玩确认"
+    },
+    {
+      "id": "LEV-001",
+      "type": "level",
+      "name": "8 关简易版结构",
+      "summary": "8 个战斗关卡：基础投掷、部位、快速敌人、微风、x2、风+x2、干扰型、Boss。",
+      "confirmed": false,
+      "confirmationNote": "当前内容范围建议，待用户确认"
+    },
+    {
+      "id": "LEV-002",
+      "type": "level",
+      "name": "复制区域出现规则",
+      "summary": "第1-4关无复制区；第5-6关固定x2；第7关可选x2/x3；第8关默认无x3，可放偏离最短路线的x2。",
+      "confirmed": false,
+      "confirmationNote": "设计建议值，待用户确认"
+    },
+    {
+      "id": "LEV-003",
+      "type": "level",
+      "name": "8关敌人生命与攻击表",
+      "summary": "采用 numeric-balance-v0.5 中的敌人生命、攻击、建议等级和预期有效投掷次数；全部标记为待实测。",
+      "confirmed": false,
+      "confirmationNote": "参数必须经试玩校准，不能视为已平衡"
+    },
+    {
+      "id": "ART-001",
+      "type": "art",
+      "name": "穿越混搭抽象漫画风",
+      "summary": "原创命名、高度抽象搞怪漫画造型；不要求统一时代、世界观或剧情；背景服务弹道可读性。",
+      "confirmed": true,
+      "confirmationNote": "用户已明确确认方向"
+    },
+    {
+      "id": "ART-002",
+      "type": "art",
+      "name": "荒诞悬空擂台背景",
+      "summary": "低对比远景、少量中景装饰、大面积战斗留白、角色与投掷物高对比；不使用现实品牌标识。",
+      "confirmed": false,
+      "confirmationNote": "推荐方案，待用户确认首版背景"
+    },
+    {
+      "id": "UI-001",
+      "type": "ui",
+      "name": "轨迹预览与复制预览",
+      "summary": "复制区前显示主轨迹，穿越点后显示未来1.5秒的2/3条半透明虚线；显示力度和当前回合信息。",
+      "confirmed": false,
+      "confirmationNote": "设计建议值，待原型验证"
+    },
+    {
+      "id": "AUD-001",
+      "type": "audio",
+      "name": "投掷、复制与部位命中反馈",
+      "summary": "复制区使用短闪与数量提示音；头/身/腿使用不同强度的命中反馈；一次投掷最多一次强反馈。",
+      "confirmed": false,
+      "confirmationNote": "待原型验证"
+    },
+    {
+      "id": "PLAT-001",
+      "type": "platform",
+      "name": "抖音小游戏横屏单机 PvE",
+      "summary": "目标形态为横屏16:9抖音小游戏；简易版单机PvE，不实现在线1v1。平台包体、内存和审核限制以发布前官方口径核验。",
+      "confirmed": false,
+      "confirmationNote": "产品形态已明确，具体平台硬指标仍需真机和官方口径核验"
+    }
+  ]
+}

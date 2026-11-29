@@ -1,0 +1,27 @@
+{
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true,
+    "autoCompile": true,
+    "compileHotReLoad": true,
+    "nativeCompile": true
+  },
+  "appid": "ttda9eac2344e68eda07",
+  "projectname": "爆裂高手",
+  "douyinProjectType": "native",
+  "cloudfunctionRoot": "cloudfunctions/",
+  "unity": {
+    "build": {
+      "webgl": "",
+      "native": {}
+    },
+    "arch": "both",
+    "unityToolsVersion": null,
+    "starkSdkVersion": "Without StarkSDK",
+    "unityEngineVersion": "6000.3.25f1",
+    "publishType": "5"
+  }
+}

@@ -1,0 +1,35 @@
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+.env
+.local-data/
+
+# Unity
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+mono_crash.*.json
+
+# Regenerable Unity / Douyin exports
+/burstDuel/
+/burstDuel0.1/
+/tt-minigame/
+.dy-game-cache/
+
+# Unity generated project files
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
