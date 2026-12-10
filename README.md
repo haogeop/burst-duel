@@ -71,3 +71,7 @@ POST /api/ads/reward/claim
 - [必接能力清单](docs/essential-skills-checklist.md)
 - [Unity 小游戏开发规范](docs/unity-mini-game-plan.md)
 - [开源 Unity 复用调研](docs/open-source-unity-reuse-audit.md)
+
+## 备份与恢复
+
+仓库保存 Unity 工程、后端、美术、设计文档，以及从工程外补充归档的图片、截图和开发记录。历史导出包与六份参考项目源码快照保存在 [工作区备份 Release](https://github.com/haogeop/burst-duel/releases/tag/workspace-backup-2026-12-10)。恢复方法、文件位置和校验说明见 [本地工作区备份与恢复](docs/workspace-backup.md)。
